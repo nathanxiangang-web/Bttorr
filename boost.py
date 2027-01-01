@@ -15,6 +15,7 @@ from pathlib import Path
 import libtorrent as lt
 
 from bridge import Bridge
+from coordinator import Coordinator
 from find import checked_torrent, discover
 import meta_source
 from prepare import ROOT, R, SECRET
@@ -79,7 +80,8 @@ def public_sources(key, on_pass=None):
 
 
 class Worker:
-    def __init__(self, q, bridge, runtime, stall=8, online=True, relay=False):
+    def __init__(self, q, bridge, runtime, stall=8, online=True, relay=False, cross=None):
+        self.cross = cross
         self.q, self.bridge, self.runtime = q, bridge, Path(runtime)
         self.stall, self.online = stall, online
         self.relay = relay
@@ -94,6 +96,8 @@ class Worker:
         self.watched = {}
 
     def close(self):
+        if self.cross:
+            self.cross.close()
         for key in list(self.owned):
             try:
                 self.cleanup(key)
@@ -109,6 +113,8 @@ class Worker:
         write_json(self.owned_path, self.owned)
 
     def cleanup(self, key, exists=True):
+        if self.cross:
+            self.cross.cancel(key)
         # Remove only addresses recorded as added by this worker. Never delete user data.
         self.stop_meta(key)
         self.bridge.unregister(key)
@@ -223,6 +229,8 @@ class Worker:
             left=t['amount_left'],
             served_bytes=max(row.get('served_bytes', 0), self.bridge.served(key)),
         )
+        if self.cross:
+            self.cross.poll(self.q, key, row, state == 'active', missing_indices)
         if state == 'awaiting_metadata':
             self.metadata(key, row, now)
             return
@@ -242,6 +250,8 @@ class Worker:
         if quiet < self.stall:
             row['state'] = 'watching'
             return
+        if self.cross and key in self.cross.jobs:
+            row['state'] = 'cross_downloading'
         if key in self.lookup:
             pending = self.lookup[key]
             if pending.done():
@@ -272,12 +282,25 @@ class Worker:
         if local:
             row['added'] += self.attach(key, [local['url']])
         row['state'] = 'supplemented' if key in self.owned else 'no_source'
+        if self.cross and row['covered'] < len(gaps):
+            mode = peer_mode(self.q)
+            if mode in ('standard', 'local'):
+                self.cross.search(
+                    self.q, ti, raw, gaps, row, mode == 'standard' and self.online, now, self.watched
+                )
+                if key in self.cross.jobs:
+                    row['state'] = 'cross_downloading'
         if key in self.lookup and key not in self.owned:
             row['state'] = 'probing'
         if (
             self.online
             and row['covered'] < len(gaps)
             and ti.num_files() == 1
+            and (
+                not self.cross
+                or key not in self.cross.jobs
+                or ti.name().startswith(('archlinux-', 'ubuntu-'))
+            )
             and key not in self.lookup
             and now >= row.get('search_at', 0)
             and len(self.lookup) < 2
@@ -331,7 +354,10 @@ def run(args):
         signal.signal(sig, lambda *_: stop.set())
     token = json.loads(SECRET.read_text())['bridge']
     bridge = Bridge(ROOT / 'library', port=BRIDGE_PORT, token=token, downloads=R / 'downloads').start()
-    service = Worker(client(), bridge, R, stall=args.stall, online=not args.local_only, relay=True)
+    search = Coordinator(ROOT / 'inbox', R, online=not args.local_only, rcm=args.rcm)
+    service = Worker(
+        client(), bridge, R, stall=args.stall, online=not args.local_only, relay=True, cross=search
+    )
     try:
         while not stop.is_set():
             try:
@@ -387,6 +413,7 @@ def main():
     serve = sub.add_parser('run')
     serve.add_argument('--stall', type=int, default=8)
     serve.add_argument('--local-only', action='store_true')
+    serve.add_argument('--rcm', action='store_true', help='look up file sizes via a configured BiglyBT')
     sub.add_parser('status')
     mode = sub.add_parser('mode', help='Change peer connectivity for the project qBittorrent instance')
     mode.add_argument('value', choices=['local', 'standard'])

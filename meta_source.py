@@ -103,6 +103,13 @@ class Source:
             raise ValueError("invalid peer port")
         self._handle.connect_peer(("127.0.0.1", port))
 
+    def publish(self, index, data):
+        """Make an already checked piece available on the isolated target swarm."""
+        self._handle.add_piece(index, data, 0)
+
+    def uploaded(self):
+        return self._handle.status().total_payload_upload
+
     def close(self):
         if self._handle is not None:
             self._session.remove_torrent(self._handle)

@@ -25,8 +25,10 @@ case "${1:-status}" in
   mode|add)
     .venv/bin/python -B boost.py "$@" ;;
   start)
+    shift
+    case "${*:-}" in ""|--rcm|--local-only) ;; *) echo 'Expected --rcm or --local-only' >&2; exit 2 ;; esac
     start_qbt
-    start_unit magnet-boost-worker "$home/.venv/bin/python" -Bu "$home/boost.py" run ;;
+    start_unit magnet-boost-worker "$home/.venv/bin/python" -Bu "$home/boost.py" run "$@" ;;
   stop)
     for n in magnet-boost-worker magnet-boost-qbt; do
       if systemctl is-active -q "$n"; then sudo -n systemctl stop "$n"; fi
@@ -36,5 +38,5 @@ case "${1:-status}" in
     if systemctl -q is-active magnet-boost-qbt; then
       .venv/bin/python -B boost.py status
     fi ;;
-  *) echo 'usage: bash dev.sh setup|qbt|start|mode local|mode standard|add -|status|stop' >&2; exit 2 ;;
+  *) echo 'usage: bash dev.sh setup|qbt|start [--rcm|--local-only]|mode local|mode standard|add -|status|stop' >&2; exit 2 ;;
 esac

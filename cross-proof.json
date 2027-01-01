@@ -1,0 +1,119 @@
+{
+  "parallel": {
+    "test_id": "df0b1d0d0f",
+    "packed": false,
+    "simultaneous_samples": 1,
+    "uploaded": {
+      "first": 2097152,
+      "last": 2097152
+    },
+    "overlap_seconds": 7,
+    "announced": [
+      "first",
+      "last"
+    ],
+    "worker": "complete",
+    "cross": {
+      "state": "serving",
+      "sources": {
+        "ffb83121f038b3cac652e284deacc2af68984ac1": {
+          "confidence": "full",
+          "received": 2097152,
+          "verified": 32,
+          "verified_bytes": 2097152,
+          "rejected": 0,
+          "first_ms": 1205,
+          "last_ms": 7648
+        },
+        "5e329908f651bcbb0f75811c42280fb8e144f17c": {
+          "confidence": "size",
+          "received": 2097152,
+          "verified": 32,
+          "verified_bytes": 2097152,
+          "rejected": 0,
+          "first_ms": 1407,
+          "last_ms": 8451
+        }
+      },
+      "verified": 64,
+      "parallel_ticks": 1,
+      "parallel_seconds": 7,
+      "uploaded": 4194304
+    },
+    "metadata_offered": true,
+    "received": 64,
+    "bytes_equal": true,
+    "webseeds": 0,
+    "elapsed_s": 30.68
+  },
+  "packed": {
+    "test_id": "6ac43a7723",
+    "packed": true,
+    "simultaneous_samples": 0,
+    "uploaded": {
+      "first": 2097152,
+      "last": 2109497
+    },
+    "overlap_seconds": 7,
+    "announced": [
+      "first",
+      "last"
+    ],
+    "worker": "complete",
+    "cross": {
+      "state": "serving",
+      "sources": {
+        "975b00b5b91ca8c20d72d23c7bc6d860057b7199": {
+          "confidence": "full",
+          "received": 2097152,
+          "verified": 32,
+          "verified_bytes": 2097152,
+          "rejected": 0,
+          "first_ms": 1205,
+          "last_ms": 7647
+        },
+        "2f93d565cf3e74f187263b0ac92109426ed58061": {
+          "confidence": "size",
+          "received": 2109497,
+          "verified": 32,
+          "verified_bytes": 2097152,
+          "rejected": 0,
+          "first_ms": 1407,
+          "last_ms": 8048
+        }
+      },
+      "verified": 64,
+      "parallel_ticks": 0,
+      "parallel_seconds": 7,
+      "uploaded": 4194304
+    },
+    "metadata_offered": true,
+    "received": 64,
+    "bytes_equal": true,
+    "webseeds": 0,
+    "elapsed_s": 31.18
+  },
+  "online_catalog": {
+    "official": "cdf37bb22c748fa8cb1594bdc39efed1bcd5cc31",
+    "size": 1538670592,
+    "matches": [
+      {
+        "btih": "9d8fc7143cd922d9c041fd55ac06c626d4315fe1",
+        "source_file": 0,
+        "confidence": "size"
+      },
+      {
+        "btih": "cbf899d67e34640d8221ee082080e59d046caf3e",
+        "source_file": 0,
+        "confidence": "size"
+      }
+    ]
+  },
+  "untag": {
+    "verified_before_untag": 6,
+    "task_retained": true,
+    "auxiliary_storage_released": true,
+    "webseeds": 0
+  },
+  "tests": 80
+}
