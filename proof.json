@@ -1,0 +1,157 @@
+{
+  "public_wait_all": [
+    {
+      "stage": "metadata",
+      "name": "archlinux-2025.12.01-x86_64.iso",
+      "size": 1538670592,
+      "elapsed_s": 13.58
+    },
+    {
+      "stage": "sample",
+      "verified_pieces": [
+        2829,
+        2830
+      ],
+      "verified_bytes": 1048576,
+      "served_bytes": 1572864,
+      "mirrors": 3,
+      "alternate_torrents": 2,
+      "webseeds": 0,
+      "elapsed_s": 97.04
+    }
+  ],
+  "public_first_verified": [
+    {
+      "stage": "metadata",
+      "name": "archlinux-2025.12.01-x86_64.iso",
+      "size": 1538670592,
+      "elapsed_s": 15.59
+    },
+    {
+      "stage": "sample",
+      "verified_pieces": [
+        633,
+        634
+      ],
+      "verified_bytes": 1048576,
+      "served_bytes": 1572864,
+      "mirrors": 1,
+      "alternate_torrents": null,
+      "webseeds": 0,
+      "elapsed_s": 51.04
+    }
+  ],
+  "local_pieces": [
+    {
+      "qbt": "v5.3.2",
+      "api": "2.16.2",
+      "test_id": "ee1ec35bb6",
+      "received": 40,
+      "metadata": true,
+      "initial": 40,
+      "missing": 24
+    },
+    {
+      "qbt": "v5.3.2",
+      "api": "2.16.2",
+      "test_id": "ee1ec35bb6",
+      "received": 64,
+      "metadata": true,
+      "initial": 40,
+      "missing": 24,
+      "worker": "complete",
+      "covered": 24,
+      "webseeds": 0,
+      "bytes_equal": true,
+      "bytes": 4194304,
+      "elapsed_s": 13.87
+    }
+  ],
+  "cross_task": [
+    {
+      "stage": "initial",
+      "tasks": {
+        "A": {
+          "id": "9d0c20c89c",
+          "total": 64,
+          "initial": 40,
+          "state": "stalledDL"
+        },
+        "B": {
+          "id": "abed9e5fcb",
+          "total": 32,
+          "initial": 12,
+          "state": "stalledDL"
+        }
+      }
+    },
+    {
+      "stage": "complete",
+      "tasks": {
+        "A": {
+          "id": "9d0c20c89c",
+          "total": 64,
+          "initial": 40,
+          "state": "stalledUP",
+          "worker": "complete",
+          "covered": 24,
+          "added": 1,
+          "received": 64,
+          "webseeds": 0,
+          "progress": 1,
+          "bytes_equal": true
+        },
+        "B": {
+          "id": "abed9e5fcb",
+          "total": 32,
+          "initial": 12,
+          "state": "stalledUP",
+          "worker": "complete",
+          "covered": 20,
+          "added": 1,
+          "received": 32,
+          "webseeds": 0,
+          "progress": 1,
+          "bytes_equal": true
+        }
+      },
+      "bytes_each": 4194304,
+      "elapsed_s": 13.79
+    }
+  ],
+  "bare_magnet": [
+    {
+      "stage": "control",
+      "state": "metaDL",
+      "untouched": true
+    },
+    {
+      "stage": "complete",
+      "metadata_offered": true,
+      "bytes_equal": true,
+      "pieces": 17,
+      "served_bytes": 1048589,
+      "webseeds": 0,
+      "elapsed_s": 23.05
+    }
+  ],
+  "cli": [
+    {
+      "cli": "add -",
+      "accepted": true,
+      "rejected_duplicate": true,
+      "worker_seen": true
+    }
+  ],
+  "environment": {
+    "qbt": "v5.3.2",
+    "api": "2.16.2",
+    "peer_mode": "local",
+    "final_queue": 0
+  },
+  "unit_tests": [
+    "Ran 53 tests in 4.182s",
+    "",
+    "OK"
+  ]
+}

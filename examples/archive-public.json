@@ -1,0 +1,217 @@
+{
+  "archlinux-2025.12.01-x86_64": {
+    "d1": "ia601606.us.archive.org",
+    "dir": "/26/items/archlinux-2025.12.01-x86_64",
+    "files": [
+      {
+        "name": "archlinux-2025.12.01-x86_64.iso",
+        "sha1": "8cd00322357641ced0b5875a0787b9ee96584cbd",
+        "size": "1538670592"
+      },
+      {
+        "name": "archlinux-2025.12.01-x86_64_archive.torrent",
+        "sha1": "f04d8e6a9fc1d2b539efeb63e9ff13dd1a45074e",
+        "size": "31148"
+      }
+    ]
+  },
+  "archlinux-2025.12.01-x86_64_202608": {
+    "d1": "ia600502.us.archive.org",
+    "dir": "/13/items/archlinux-2025.12.01-x86_64_202608",
+    "files": [
+      {
+        "name": "archlinux-2025.12.01-x86_64.iso",
+        "sha1": "8cd00322357641ced0b5875a0787b9ee96584cbd",
+        "size": "1538670592"
+      },
+      {
+        "name": "archlinux-2025.12.01-x86_64_202608_archive.torrent",
+        "sha1": "1d79d1c6292095d61fd2cc050ada400e80b7c5fd",
+        "size": "31211"
+      }
+    ]
+  },
+  "archlinux-2026.05.04-x86_64": {
+    "d1": "ia903104.us.archive.org",
+    "dir": "/17/items/archlinux-2026.05.04-x86_64",
+    "files": [
+      {
+        "name": "archlinux-2026.05.04-x86_64.iso",
+        "sha1": "4bb8f994be3f948bdf810a58c73a7a970a95a663",
+        "size": "1552744448"
+      },
+      {
+        "name": "archlinux-2026.05.04-x86_64_archive.torrent",
+        "sha1": "072731e59a6febe688fc3e08811393fda9e1d853",
+        "size": "31409"
+      }
+    ]
+  },
+  "ubuntu-22.04.5-2025.07.01-desktop-amd64": {
+    "d1": "ia600502.us.archive.org",
+    "dir": "/7/items/ubuntu-22.04.5-2025.07.01-desktop-amd64",
+    "files": [
+      {
+        "name": "ubuntu-22.04.5-2025.07.01-desktop-amd64.iso",
+        "sha1": "7840dba7452fe75723ff814fc0820d444e29ec19",
+        "size": "6292529152"
+      },
+      {
+        "name": "ubuntu-22.04.5-2025.07.01-desktop-amd64_archive.torrent",
+        "sha1": "017509d711a54bde2612e589c2693b0e708217d3",
+        "size": "32143"
+      }
+    ]
+  },
+  "ubuntu-22.04.5-desktop-amd64": {
+    "d1": "ia600802.us.archive.org",
+    "dir": "/10/items/ubuntu-22.04.5-desktop-amd64",
+    "files": [
+      {
+        "name": "ubuntu-22.04.5-desktop-amd64_archive.torrent",
+        "sha1": "60cddad687da9a72758431782059b72a5cf0b164",
+        "size": "24573"
+      }
+    ]
+  },
+  "ubuntu-22.04.5-live-server-amd64": {
+    "d1": "ia601507.us.archive.org",
+    "dir": "/15/items/ubuntu-22.04.5-live-server-amd64",
+    "files": [
+      {
+        "name": "ubuntu-22.04.5-live-server-amd64.iso",
+        "sha1": "4adf113218c674d3cc97febafc8eda6507f87564",
+        "size": "2136926208"
+      },
+      {
+        "name": "ubuntu-22.04.5-live-server-amd64_archive.torrent",
+        "sha1": "c22f3232d901ff9b2af24cec8ac56c482a1abfa1",
+        "size": "43105"
+      }
+    ]
+  },
+  "ubuntu-24.04.3-desktop-amd64": {
+    "d1": "ia601000.us.archive.org",
+    "dir": "/2/items/ubuntu-24.04.3-desktop-amd64",
+    "files": [
+      {
+        "name": "ubuntu-24.04.3-desktop-amd64.iso",
+        "sha1": "4b89c48c7d942eacba67a14bf76c16fe7422571a",
+        "size": "6345887744"
+      },
+      {
+        "name": "ubuntu-24.04.3-desktop-amd64_archive.torrent",
+        "sha1": "73a8cc1cc32001cc93339c1db7ce2b19a2b5e097",
+        "size": "32272"
+      }
+    ]
+  },
+  "ubuntu-24.04.3-desktop-amd64_202509": {
+    "d1": "ia601503.us.archive.org",
+    "dir": "/2/items/ubuntu-24.04.3-desktop-amd64_202509",
+    "files": [
+      {
+        "name": "ubuntu-24.04.3-desktop-amd64.iso",
+        "sha1": "a562f2332d281577098498d00369096e5444d7ce",
+        "size": "4852449280"
+      },
+      {
+        "name": "ubuntu-24.04.3-desktop-amd64_202509_archive.torrent",
+        "sha1": "b65f03829c60ef9c8c5c70b45616d792872da291",
+        "size": "25215"
+      }
+    ]
+  },
+  "ubuntu-24.04.3-live-server-amd64": {
+    "d1": "ia600703.us.archive.org",
+    "dir": "/20/items/ubuntu-24.04.3-live-server-amd64",
+    "files": [
+      {
+        "name": "ubuntu-24.04.3-live-server-amd64.iso",
+        "sha1": "03a558cb340f37adf5d03237537f24d7db70998c",
+        "size": "3303444480"
+      },
+      {
+        "name": "ubuntu-24.04.3-live-server-amd64_archive.torrent",
+        "sha1": "e9bba02f0d84a71d856a40126c4e4be27f9c202f",
+        "size": "33573"
+      }
+    ]
+  },
+  "ubuntu-24.04.3-lts_store": {
+    "d1": "ia600406.us.archive.org",
+    "dir": "/3/items/ubuntu-24.04.3-lts_store",
+    "files": [
+      {
+        "name": "ubuntu-24.04.3-lts_store_archive.torrent",
+        "sha1": "4d4b02361389570a3419cc898f98e5d3c7b1d92e",
+        "size": "2104"
+      }
+    ]
+  },
+  "ubuntu-24.04.4-desktop-amd64.iso": {
+    "d1": "ia601904.us.archive.org",
+    "dir": "/35/items/ubuntu-24.04.4-desktop-amd64.iso",
+    "files": [
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64.iso_archive.torrent",
+        "sha1": "e2773d45eb23a7e72c6961f48893c114493b8f99",
+        "size": "1874"
+      }
+    ]
+  },
+  "ubuntu-24.04.4-desktop-amd64": {
+    "d1": "ia600901.us.archive.org",
+    "dir": "/24/items/ubuntu-24.04.4-desktop-amd64",
+    "files": [
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64.iso",
+        "sha1": "9bd9e8d1869dd394b1338beae7f684e77ff8565e",
+        "size": "6655619072"
+      },
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64_archive.torrent",
+        "sha1": "69d1045557dce7fe678b692d7e4daed8d1f002ea",
+        "size": "34575"
+      }
+    ]
+  },
+  "ubuntu-24.04.4-desktop-amd64_202604": {
+    "d1": "ia601407.us.archive.org",
+    "dir": "/2/items/ubuntu-24.04.4-desktop-amd64_202604",
+    "files": [
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64_202604_archive.torrent",
+        "sha1": "70de5e28cd6ffac313a42b79bddf667d3cbc8d26",
+        "size": "90072"
+      }
+    ]
+  },
+  "ubuntu-24.04.4-desktop-amd64_20260422": {
+    "d1": "ia903101.us.archive.org",
+    "dir": "/27/items/ubuntu-24.04.4-desktop-amd64_20260422",
+    "files": [
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64_20260422_archive.torrent",
+        "sha1": "edb0262a8d2445c7e755a149eac566611b819e94",
+        "size": "14806"
+      }
+    ]
+  },
+  "ubuntu-24.04.4-desktop-amd64_202605": {
+    "d1": "ia601606.us.archive.org",
+    "dir": "/11/items/ubuntu-24.04.4-desktop-amd64_202605",
+    "files": [
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64.iso",
+        "sha1": "9bd9e8d1869dd394b1338beae7f684e77ff8565e",
+        "size": "6655619072"
+      },
+      {
+        "name": "ubuntu-24.04.4-desktop-amd64_202605_archive.torrent",
+        "sha1": "a33df757fba4b8afabee89fd8efdd3ca1d54c143",
+        "size": "33818"
+      }
+    ]
+  }
+}
